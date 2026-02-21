@@ -1,0 +1,20 @@
+Welcome to the displacement-risk-index wiki. This repository includes the R scripts for each of the indicators. For each indicator there is a data-gen script, which prepares the data for visualization, and viz script, which generates the descriptive statistics and the visuals for the methodology document. The outputs from the viz script feeds the `consolidatedFinalValues.R` script, which generates FinalIndicators.xlsx. 
+
+For some of the more complex indicators additional calculation is required. The documentation describing these processes will be included below.
+
+**Indicators** 
+1. People of Color
+2. Linguistic Isolation
+3. Educational Attainment
+4. Housing Tenancy
+5. Cost Burden
+6. Household Income
+7. Access to Jobs
+8. Proximity to Transit
+9. Proximity to Current or Future HCT
+10. Proximity to Core Business
+11. Proximity to Civic Infrastructure
+12. Proximity to High Income Neighborhood
+13. Development Capacity
+14. Median Rent
+15. Voter Turnout
