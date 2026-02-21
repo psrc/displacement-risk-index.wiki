@@ -11,7 +11,7 @@ For some of the more complex indicators (transit-related), additional calculatio
 6. Household Income
 7. Access to Jobs
 8. [Proximity to Transit](https://github.com/psrc/displacement-risk-index/wiki/08%E2%80%90Proximity-to-Transit)
-9. Proximity to Current or Future HCT
+9. [Proximity to Current or Future HCT](https://github.com/psrc/displacement-risk-index/wiki/09%E2%80%90Proximity-to-Current-or-Future-hct)
 10. Proximity to Core Business
 11. Proximity to Civic Infrastructure
 12. Proximity to High Income Neighborhood
