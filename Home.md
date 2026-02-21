@@ -1,6 +1,6 @@
-Welcome to the displacement-risk-index wiki. This repository includes the R scripts for each of the indicators. For each indicator there is a data-gen script, which prepares the data for visualization, and viz script, which generates the descriptive statistics and the visuals for the methodology document. The outputs from the viz script feeds the `consolidatedFinalValues.R` script, which generates FinalIndicators.xlsx. 
+Welcome to the displacement-risk-index wiki. This repository includes the R scripts for each of the indicators. For each indicator there is a data-gen script, which prepares the data for visualization, and viz script, which generates the descriptive statistics and the visuals for the methodology document. The outputs from the viz script feeds the `consolidatedFinalValues.R` script, which generates `FinalIndicators.xlsx`. 
 
-For some of the more complex indicators additional calculation is required. The documentation describing these processes will be included below.
+For some of the more complex indicators (transit-related), additional calculation is required. The documentation describing these processes will be included below - linked to the indicator.
 
 **Indicators** 
 1. People of Color
